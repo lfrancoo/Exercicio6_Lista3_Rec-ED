@@ -8,7 +8,7 @@ public class Serie {
     }
 
     // Função recursiva para calcular fatorial
-    private long fatorial(int n) {
+    public long fatorial(int n) {
 
         if (n == 1) {
             return 1;
