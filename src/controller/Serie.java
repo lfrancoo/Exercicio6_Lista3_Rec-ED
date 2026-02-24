@@ -32,7 +32,6 @@ public class Serie {
          * somatória até (n - 1)
          * +
          * 1 dividido por n fatorial.
-         *
          * S(n) = S(n-1) + 1/n!
          */
         return somatoria(n - 1) + (1.0 / fatorial(n));
